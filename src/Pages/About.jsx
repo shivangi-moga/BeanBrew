@@ -73,10 +73,6 @@ function About() {
 
             </div>
 
-            <button className="about-btn">
-              Discover More
-            </button>
-
           </div>
 
         </div>
