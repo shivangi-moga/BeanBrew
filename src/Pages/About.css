@@ -482,3 +482,10 @@ body {
     min-width: 0 !important;
   }
 }
+
+
+@media (max-width: 600px) {
+  .aboutiimage {
+    margin-top:50px;
+  }
+}

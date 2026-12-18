@@ -54,7 +54,7 @@ function Home() {
 
         <div className="hero-content">
 
-          <span>WELCOME TO OUR COFFEE HOUSE</span>
+          <span>WELCOME TO OUR COFFEE SHOP</span>
 
           <h1>
             Start Your Day With
