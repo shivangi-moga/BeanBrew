@@ -1,5 +1,4 @@
 
-
 /* ==============================
    GLOBAL CSS
 ============================== */
@@ -27,7 +26,7 @@
 
 .home-hero {
   width: 100%;
-  min-height: 620px;
+  min-height: 600px;
   display: flex;
   align-items: center;
   padding: 80px 8%;
@@ -37,8 +36,8 @@
       rgba(35, 20, 12, 0.85),
       rgba(35, 20, 12, 0.35)
     ),
-    url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1800");
-  background-size: cover;
+url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1500");
+ background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
@@ -69,27 +68,29 @@
 }
 
 .hero-content p {
+  max-width: 530px;
   font-size: 17px;
   line-height: 1.8;
   color: #f3e8dc;
-  max-width: 530px;
 }
 
 .hero-buttons {
   display: flex;
   flex-wrap: wrap;
-  gap: 18px;
+  gap: 15px;
   margin-top: 30px;
 }
 
 .home-btn,
 .home-btn-outline {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   padding: 14px 25px;
   border-radius: 30px;
   font-size: 15px;
   font-weight: 600;
-  transition: 0.35s ease;
+  transition: 0.3s ease;
 }
 
 .home-btn {
@@ -99,7 +100,7 @@
 
 .home-btn:hover {
   background: #a66d3c;
-  transform: translateY(-5px);
+  transform: translateY(-4px);
 }
 
 .home-btn-outline {
@@ -110,7 +111,7 @@
 .home-btn-outline:hover {
   background: white;
   color: #49301f;
-  transform: translateY(-5px);
+  transform: translateY(-4px);
 }
 
 /* ==============================
@@ -120,7 +121,7 @@
 @keyframes heroReveal {
   from {
     opacity: 0;
-    transform: translateY(45px);
+    transform: translateY(35px);
   }
 
   to {
@@ -132,7 +133,7 @@
 @keyframes cardReveal {
   from {
     opacity: 0;
-    transform: translateY(35px);
+    transform: translateY(25px);
   }
 
   to {
@@ -148,7 +149,7 @@
 .section-heading {
   width: 100%;
   text-align: center;
-  margin-bottom: 45px;
+  margin: 0 auto 40px;
 }
 
 .section-heading span {
@@ -161,10 +162,13 @@
 .section-heading h2 {
   color: #49301f;
   font-size: 40px;
-  margin: 15px 0;
+  line-height: 1.3;
+  margin: 13px 0;
 }
 
 .section-heading p {
+  max-width: 650px;
+  margin: 0 auto;
   color: #777;
   font-size: 15px;
   line-height: 1.7;
@@ -176,26 +180,30 @@
 
 .popular-menu {
   width: 100%;
-  padding: 85px 7%;
+  padding: 80px 6%;
   background: #fff8eb;
 }
 
 .product-container {
   width: 100%;
   max-width: 1200px;
-  margin: auto;
+  margin: 0 auto;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 28px;
+  gap: 25px;
+  align-items: stretch;
 }
 
 .product-card {
+  width: 100%;
   min-width: 0;
+  display: flex;
+  flex-direction: column;
   background: white;
   border-radius: 17px;
   overflow: hidden;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
-  transition: 0.4s ease;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.35s ease;
   animation: cardReveal 0.8s ease both;
 }
 
@@ -208,35 +216,40 @@
 }
 
 .product-card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 15px 35px rgba(73,48,31,0.18);
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(73, 48, 31, 0.16);
 }
 
 .product-card img {
   display: block;
   width: 100%;
-  height: 260px;
+  height: 250px;
+  flex-shrink: 0;
   object-fit: cover;
-  transition: 0.6s ease;
+  transition: 0.5s ease;
 }
 
 .product-card:hover img {
-  transform: scale(1.08);
+  transform: scale(1.05);
 }
 
 .product-details {
-  padding: 23px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 22px;
 }
 
 .product-details h3 {
   color: #49301f;
-  font-size: 22px;
+  font-size: 21px;
   margin-bottom: 10px;
 }
 
 .product-details p {
   color: #777;
   font-size: 14px;
+  line-height: 1.6;
 }
 
 .product-bottom {
@@ -244,21 +257,26 @@
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  margin-top: 22px;
+  margin-top: auto;
+  padding-top: 20px;
 }
 
 .product-bottom span {
   color: #a4774e;
-  font-size: 23px;
+  font-size: 22px;
   font-weight: 700;
 }
 
 .product-bottom a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   color: white;
   background: #765035;
   padding: 10px 16px;
   border-radius: 8px;
   font-size: 13px;
+  white-space: nowrap;
   transition: 0.3s;
 }
 
@@ -270,7 +288,7 @@
 .menu-btn {
   display: block;
   width: fit-content;
-  margin: 45px auto 0;
+  margin: 40px auto 0;
   background: #765035;
   color: white;
   padding: 14px 28px;
@@ -290,9 +308,15 @@
 
 .why-section {
   width: 100%;
-  padding: 75px 20px;
+  padding: 75px 5%;
   background: #fff8eb;
-  overflow: hidden;
+}
+
+.why-section .section-heading {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto 45px;
+  text-align: center;
 }
 
 .why-section .section-heading em {
@@ -301,28 +325,31 @@
 
 .why-container {
   width: 100%;
-  max-width: 1050px;
-  margin: 40px auto 0;
+  max-width: 1200px;
+  margin: 0 auto;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 25px;
+  justify-content: center;
+  justify-items: stretch;
+  align-items: stretch;
 }
 
 .why-card {
   width: 100%;
   min-width: 0;
-  min-height: 300px;
-  padding: 35px 20px;
+  min-height: 290px;
+  padding: 30px 22px;
   background: white;
   border: 1px solid #e2d8c8;
-  border-radius: 23px;
+  border-radius: 20px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
-  box-shadow: 0 8px 30px rgba(73,48,31,0.07);
-  transition: 0.4s ease;
+  box-shadow: 0 8px 25px rgba(73, 48, 31, 0.07);
+  transition: 0.35s ease;
   animation: cardReveal 0.8s ease both;
 }
 
@@ -336,21 +363,21 @@
 
 .why-card:hover {
   transform: translateY(-8px);
-  box-shadow: 0 15px 35px rgba(73,48,31,0.13);
+  box-shadow: 0 15px 35px rgba(73, 48, 31, 0.13);
 }
 
 .why-icon {
-  width: 75px;
-  height: 75px;
+  width: 72px;
+  height: 72px;
   flex-shrink: 0;
   display: flex;
   align-items: center;
   justify-content: center;
   background: #eee0c2;
   border-radius: 50%;
-  font-size: 36px;
+  font-size: 34px;
   margin-bottom: 20px;
-  transition: 0.4s ease;
+  transition: 0.35s ease;
 }
 
 .why-card:hover .why-icon {
@@ -359,14 +386,14 @@
 
 .why-card h3 {
   color: #49301f;
-  font-size: 21px;
-  font-weight: 500;
+  font-size: 20px;
+  font-weight: 600;
   margin-bottom: 12px;
 }
 
 .why-card p {
   color: #858585;
-  font-size: 15px;
+  font-size: 14px;
   line-height: 1.7;
   max-width: 280px;
 }
@@ -377,15 +404,15 @@
 
 .offer-section {
   width: 100%;
-  min-height: 450px;
-  padding: 80px 8%;
+  min-height: 440px;
+  padding: 75px 8%;
   display: flex;
   align-items: center;
   background:
     linear-gradient(
       90deg,
-      rgba(35,20,12,0.88),
-      rgba(35,20,12,0.35)
+      rgba(35, 20, 12, 0.88),
+      rgba(35, 20, 12, 0.35)
     ),
     url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1800");
   background-size: cover;
@@ -417,11 +444,14 @@
   color: #eee0d0;
   font-size: 16px;
   line-height: 1.7;
-  margin-bottom: 28px;
+  margin-bottom: 25px;
+  max-width: 550px;
 }
 
 .offer-btn {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   background: #c58b55;
   color: white;
   padding: 14px 25px;
@@ -432,7 +462,7 @@
 
 .offer-btn:hover {
   background: #a66d3c;
-  transform: translateY(-5px);
+  transform: translateY(-4px);
 }
 
 /* ==============================
@@ -441,57 +471,59 @@
 
 .review-section {
   width: 100%;
-  padding: 75px 7%;
+  padding: 75px 6%;
   background: #fff8eb;
 }
 
 .review-container {
   width: 100%;
   max-width: 1200px;
-  margin: auto;
+  margin: 0 auto;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 30px;
+  gap: 25px;
+  align-items: stretch;
 }
 
 .review-card {
+  width: 100%;
   min-width: 0;
-  min-height: 340px;
+  min-height: 320px;
   background: white;
-  padding: 40px 25px;
-  border-radius: 23px;
+  padding: 32px 24px;
+  border-radius: 20px;
   text-align: center;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  box-shadow: 0 8px 30px rgba(73,48,31,0.06);
-  transition: 0.4s ease;
+  box-shadow: 0 8px 25px rgba(73, 48, 31, 0.06);
+  transition: 0.35s ease;
 }
 
 .review-card:hover {
   transform: translateY(-8px);
-  box-shadow: 0 15px 35px rgba(73,48,31,0.12);
+  box-shadow: 0 15px 35px rgba(73, 48, 31, 0.12);
 }
 
 .stars {
   color: #e0a23b;
-  font-size: 25px;
+  font-size: 24px;
   letter-spacing: 4px;
-  margin-bottom: 25px;
+  margin-bottom: 20px;
 }
 
 .review-card p {
   color: #777;
-  font-size: 16px;
+  font-size: 15px;
   line-height: 1.8;
-  margin-bottom: 25px;
+  margin-bottom: 22px;
 }
 
 .review-card h3 {
   color: #49301f;
-  font-size: 21px;
-  margin-bottom: 10px;
+  font-size: 20px;
+  margin-bottom: 8px;
 }
 
 .review-card span {
@@ -513,18 +545,23 @@
 
 .visit-section h2 {
   font-size: 38px;
+  line-height: 1.3;
   margin-bottom: 15px;
+  color: white;
 }
 
 .visit-section p {
+  max-width: 650px;
+  margin: 0 auto 25px;
   color: #e4cbb2;
   font-size: 16px;
   line-height: 1.7;
-  margin-bottom: 28px;
 }
 
 .visit-section a {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   background: #c58b55;
   color: white;
   padding: 14px 27px;
@@ -539,17 +576,42 @@
 }
 
 /* ==============================
+   LAPTOP RESPONSIVE
+   3 CARDS CENTER
+============================== */
+
+@media (min-width: 1025px) {
+
+  .why-container {
+    max-width: 1200px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .why-card {
+    width: 100%;
+  }
+}
+
+/* ==============================
    TABLET RESPONSIVE
 ============================== */
 
-@media (max-width: 1024px) {
+@media (min-width: 601px) and (max-width: 1024px) {
 
   .home-hero {
-    min-height: 550px;
+    min-height: 530px;
+    padding: 70px 6%;
   }
 
   .hero-content h1 {
-    font-size: 48px;
+    font-size: 46px;
+  }
+
+  .popular-menu,
+  .review-section {
+    padding: 65px 4%;
   }
 
   .product-container {
@@ -560,26 +622,60 @@
     height: 210px;
   }
 
-  .why-container {
-    max-width: 850px;
-    gap: 15px;
+  .product-details {
+    padding: 17px;
   }
 
-  .why-card {
-    min-height: 260px;
-    padding: 25px 12px;
-  }
-
-  .why-card h3 {
+  .product-details h3 {
     font-size: 18px;
   }
 
+  .product-bottom span {
+    font-size: 19px;
+  }
+
+  .product-bottom a {
+    padding: 9px 12px;
+    font-size: 12px;
+  }
+
+  .why-section {
+    padding: 65px 4%;
+  }
+
+  .why-container {
+    width: 100%;
+    max-width: 900px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin: 0 auto;
+  }
+
+  .why-card {
+    min-height: 250px;
+    padding: 22px 12px;
+  }
+
+  .why-card h3 {
+    font-size: 17px;
+  }
+
   .why-card p {
-    font-size: 13px;
+    font-size: 12px;
+  }
+
+  .why-icon {
+    width: 62px;
+    height: 62px;
+    font-size: 29px;
   }
 
   .review-container {
     gap: 18px;
+  }
+
+  .review-card {
+    padding: 28px 18px;
   }
 }
 
@@ -592,8 +688,8 @@
   /* HERO */
 
   .home-hero {
-    min-height: 500px;
-    padding: 60px 6%;
+    min-height: 430px;
+    padding: 50px 6%;
     background-position: center;
   }
 
@@ -602,22 +698,24 @@
   }
 
   .hero-content > span {
-    font-size: 11px;
+    font-size: 10px;
     letter-spacing: 2px;
   }
 
   .hero-content h1 {
-    font-size: 34px;
-    margin: 18px 0;
+    font-size: 32px;
+    line-height: 1.25;
+    margin: 15px 0;
   }
 
   .hero-content p {
-    font-size: 14px;
+    font-size: 13px;
     line-height: 1.7;
   }
 
   .hero-buttons {
     gap: 10px;
+    margin-top: 22px;
   }
 
   .home-btn,
@@ -629,7 +727,7 @@
   /* COMMON HEADING */
 
   .section-heading {
-    margin-bottom: 28px;
+    margin-bottom: 25px;
   }
 
   .section-heading span {
@@ -638,40 +736,38 @@
   }
 
   .section-heading h2 {
-    font-size: 27px;
-    margin: 12px 0;
+    font-size: 26px;
+    margin: 10px 0;
   }
 
   .section-heading p {
-    font-size: 13px;
+    font-size: 12px;
+    line-height: 1.7;
+    padding: 0 5px;
   }
 
   /* POPULAR MENU */
 
   .popular-menu {
-    padding: 50px 5%;
+    padding: 45px 15px;
   }
 
   .product-container {
     width: 100%;
-    max-width: 350px;
-    margin: auto;
-    display: grid !important;
-    grid-template-columns: 1fr !important;
-    gap: 18px;
+    max-width: 330px;
+    margin: 0 auto;
+    grid-template-columns: 1fr;
+    gap: 17px;
   }
 
   .product-card {
-    width: 100% !important;
-    min-width: 0;
-    grid-column: auto !important;
+    width: 100%;
     border-radius: 13px;
   }
 
   .product-card img {
     width: 100%;
-    height: 190px;
-    object-fit: cover;
+    height: 175px;
   }
 
   .product-details {
@@ -680,72 +776,90 @@
 
   .product-details h3 {
     font-size: 17px;
+    margin-bottom: 7px;
   }
 
   .product-details p {
-    font-size: 13px;
-    line-height: 1.5;
+    font-size: 12px;
+    line-height: 1.6;
   }
 
   .product-bottom {
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    margin-top: 15px;
+    padding-top: 14px;
+    gap: 8px;
   }
 
   .product-bottom span {
-    font-size: 19px;
+    font-size: 18px;
   }
 
   .product-bottom a {
-    width: auto;
-    text-align: center;
-    font-size: 12px;
-    padding: 10px 15px;
+    padding: 9px 13px;
+    font-size: 11px;
   }
 
   .menu-btn {
-    margin-top: 30px;
-    padding: 12px 23px;
-    font-size: 13px;
+    margin-top: 25px;
+    padding: 11px 22px;
+    font-size: 12px;
   }
 
   /* WHY CHOOSE US */
 
-  .why-section {
+  .home-page .why-section {
+    width: 100%;
     padding: 45px 15px;
   }
 
-  .why-container {
+  .home-page .why-section .section-heading {
     width: 100%;
-    max-width: 340px;
-    margin: 25px auto 0;
-    grid-template-columns: 1fr;
-    gap: 16px;
+    margin: 0 auto 25px;
+    text-align: center;
   }
 
-  .why-card {
-    width: 100%;
-    min-height: 190px;
-    padding: 22px 15px;
-    border-radius: 16px;
+  .home-page .why-section .why-container {
+    width: 100% !important;
+    max-width: 330px !important;
+    margin: 0 auto !important;
+
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-auto-flow: row !important;
+
+    gap: 15px !important;
+    justify-content: center;
+    justify-items: center;
   }
 
-  .why-icon {
-    width: 55px;
-    height: 55px;
-    font-size: 26px;
+  .home-page .why-section .why-card {
+    width: 100% !important;
+    max-width: 330px !important;
+    min-width: 0 !important;
+    min-height: 175px !important;
+
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 20px 15px !important;
+    margin: 0 auto !important;
+  }
+
+  .home-page .why-section .why-icon {
+    width: 52px;
+    height: 52px;
+    font-size: 25px;
     margin-bottom: 12px;
   }
 
-  .why-card h3 {
+  .home-page .why-section .why-card h3 {
     font-size: 17px;
     margin-bottom: 8px;
   }
 
-  .why-card p {
+  .home-page .why-section .why-card p {
     font-size: 13px;
     line-height: 1.6;
     max-width: 270px;
@@ -754,80 +868,87 @@
   /* SPECIAL OFFER */
 
   .offer-section {
-    min-height: 350px;
-    padding: 55px 6%;
+    min-height: 320px;
+    padding: 45px 6%;
     background-position: center;
   }
 
   .offer-content > span {
     font-size: 10px;
+    letter-spacing: 2px;
   }
 
   .offer-content h2 {
-    font-size: 30px;
-    margin: 15px 0;
+    font-size: 28px;
+    line-height: 1.3;
+    margin: 13px 0;
   }
 
   .offer-content p {
-    font-size: 13px;
+    font-size: 12px;
     line-height: 1.7;
+    margin-bottom: 20px;
   }
 
   .offer-btn {
-    padding: 11px 20px;
+    padding: 11px 19px;
     font-size: 12px;
   }
 
   /* CUSTOMER REVIEWS */
 
   .review-section {
-    padding: 50px 5%;
+    padding: 45px 15px;
   }
 
   .review-container {
+    width: 100%;
+    max-width: 330px;
+    margin: 0 auto;
     grid-template-columns: 1fr;
-    gap: 16px;
+    gap: 15px;
   }
 
   .review-card {
-    min-height: 220px;
-    padding: 25px 18px;
-    border-radius: 17px;
+    min-height: 210px;
+    padding: 23px 17px;
+    border-radius: 15px;
   }
 
   .stars {
-    font-size: 21px;
-    margin-bottom: 15px;
+    font-size: 19px;
+    margin-bottom: 12px;
   }
 
   .review-card p {
-    font-size: 13px;
+    font-size: 12px;
     line-height: 1.7;
-    margin-bottom: 17px;
+    margin-bottom: 15px;
   }
 
   .review-card h3 {
-    font-size: 17px;
-    margin-bottom: 7px;
+    font-size: 16px;
+    margin-bottom: 6px;
   }
 
   .review-card span {
-    font-size: 12px;
+    font-size: 11px;
   }
 
   /* FINAL BANNER */
 
   .visit-section {
-    padding: 48px 15px;
+    padding: 42px 15px;
   }
 
   .visit-section h2 {
-    font-size: 26px;
+    font-size: 24px;
   }
 
   .visit-section p {
-    font-size: 13px;
+    font-size: 12px;
     line-height: 1.7;
+    margin-bottom: 20px;
   }
 
   .visit-section a {
@@ -840,7 +961,7 @@
   .product-card:hover,
   .why-card:hover,
   .review-card:hover {
-    transform: translateY(-4px);
+    transform: translateY(-3px);
   }
 }
 
@@ -851,28 +972,28 @@
 @media (max-width: 360px) {
 
   .home-hero {
-    min-height: 460px;
+    min-height: 400px;
+    padding: 40px 5%;
   }
 
   .hero-content h1 {
-    font-size: 29px;
+    font-size: 27px;
   }
 
   .section-heading h2 {
-    font-size: 24px;
+    font-size: 23px;
   }
 
   .popular-menu {
-    padding: 40px 4%;
+    padding: 38px 12px;
   }
 
   .product-container {
-    max-width: 300px;
-    gap: 14px;
+    max-width: 290px;
   }
 
   .product-card img {
-    height: 160px;
+    height: 155px;
   }
 
   .product-details {
@@ -883,26 +1004,69 @@
     font-size: 15px;
   }
 
-  .why-container {
-    max-width: 290px;
+  .product-bottom span {
+    font-size: 17px;
   }
 
-  .why-card {
-    min-height: 175px;
+  .home-page .why-section .why-container {
+    max-width: 290px !important;
+  }
+
+  .home-page .why-section .why-card {
+    min-height: 165px !important;
   }
 
   .why-card h3 {
-    font-size: 16px;
+    font-size: 15px;
   }
 
   .why-card p {
-    font-size: 12px;
+    font-size: 11px;
   }
 
   .offer-content h2 {
-    font-size: 27px;
+    font-size: 25px;
+  }
+
+  .visit-section h2 {
+    font-size: 22px;
   }
 }
+
+@media screen and (min-width: 1025px) {
+  .home-page .why-section {
+    width: 100%;
+    padding: 75px 5%;
+    margin: 0 auto;
+  }
+
+  .home-page .why-section .section-heading {
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+    margin: 0 auto 45px;
+  }
+
+  .home-page .why-section .why-container {
+    width: 100%;
+    max-width: 1450px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    justify-content: center;
+    align-items: stretch;
+  }
+
+  .home-page .why-section .why-card {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    min-height: 300px;
+    margin: 0;
+  }
+}
+
 
 /* ==============================
    REDUCED MOTION
