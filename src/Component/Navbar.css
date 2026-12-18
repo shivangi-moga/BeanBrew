@@ -1,0 +1,199 @@
+
+/* NAVBAR */
+
+* {
+  box-sizing: border-box;
+}
+
+.coffee-navbar {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 68px;
+  padding: 0 7%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #2b1b14;
+  color: #fffaf0;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  z-index: 99999;
+}
+
+/* LOGO */
+
+.coffee-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #d9a66f;
+}
+
+.coffee-logo h2 {
+  font-size: 22px;
+  margin: 0;
+  color: #fffaf0;
+  font-weight: 700;
+}
+
+.coffee-logo svg {
+  width: 24px;
+  height: 24px;
+}
+
+.coffee-logo span {
+  color: #d9a66f;
+}
+
+/* LINKS */
+
+.coffee-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.coffee-nav-links a {
+  text-decoration: none;
+  color: #fffaf0;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.coffee-nav-links a:hover {
+  color: #d9a66f;
+}
+
+/* BUTTONS */
+
+.coffee-nav-action {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.cart-btn {
+  background: transparent;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.order-btn {
+  background: #c58b55;
+  color: white;
+  border: none;
+  padding: 9px 19px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.order-btn:hover {
+  background: #a66d3c;
+  transform: translateY(-2px);
+}
+
+/* TOGGLE BUTTON */
+
+.toggle-btn {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #fffaf0;
+  cursor: pointer;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .coffee-navbar {
+    height: 60px;
+    padding: 0 5%;
+    flex-wrap: wrap;
+  }
+
+  .coffee-logo h2 {
+    font-size: 20px;
+  }
+
+  .coffee-logo svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .coffee-nav-action {
+    gap: 10px;
+  }
+
+  .order-btn {
+    padding: 8px 13px;
+    font-size: 12px;
+  }
+
+  .toggle-btn {
+    display: flex;
+    align-items: center;
+  }
+
+  .coffee-nav-links {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    padding: 10px 0;
+    background: #2b1b14;
+  }
+
+  .coffee-nav-links.active {
+    display: flex;
+  }
+
+  .coffee-nav-links li {
+    padding: 12px;
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 450px) {
+
+  .coffee-navbar {
+    height: 58px;
+    padding: 0 12px;
+  }
+
+  .coffee-logo h2 {
+    font-size: 18px;
+  }
+
+  .coffee-nav-action {
+    gap: 9px;
+  }
+
+  .order-btn {
+    padding: 7px 11px;
+    font-size: 11px;
+  }
+
+  .coffee-nav-links {
+    top: 58px;
+  }
+}

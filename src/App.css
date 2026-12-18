@@ -1,38 +1,89 @@
-.App {
-  text-align: center;
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
+.about-hero {
+  width: 100%;
+  min-height: 550px;
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+
+  padding: 60px 8%;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(255, 248, 235, 0.96) 0%,
+      rgba(255, 248, 235, 0.85) 45%,
+      rgba(255, 248, 235, 0.15) 100%
+    ),
+    url("/coffee.gif");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.about-content {
+  max-width: 520px;
+  color: #493323;
+}
+
+.about-content span {
+  color: #A07850;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
+
+.about-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin: 18px 0;
+  color: #493323;
+}
+
+.about-content p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #6B5746;
+}
+
+.about-content button {
+  background: #795438;
   color: white;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 30px;
+  font-size: 15px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0.3s;
 }
 
-.App-link {
-  color: #61dafb;
+.about-content button:hover {
+  background: #493323;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+  .about-hero {
+    min-height: 450px;
+    padding: 35px 6%;
+    background-position: center;
   }
-  to {
-    transform: rotate(360deg);
+
+  .about-content h1 {
+    font-size: 32px;
+  }
+
+  .about-content p {
+    font-size: 15px;
   }
 }

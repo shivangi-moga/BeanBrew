@@ -1,0 +1,349 @@
+
+/* ABOUT SECTION */
+
+.about-section {
+  width: 100%;
+  padding: 85px 7%;
+  background: #fff8eb;
+  overflow: hidden;
+}
+
+.about-container {
+  max-width: 1250px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 65px;
+}
+
+/* COFFEE GIF */
+
+.aboutiimage {
+  position: relative;
+  width: 100%;
+}
+
+.coffee-gif-frame {
+  width: 100%;
+  max-width: 520px;
+  height: 550px;
+  overflow: hidden;
+  border-radius: 50% 50% 20px 20px / 38% 38% 20px 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.10);
+}
+
+.coffee-gif-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* ABOUT CONTENT */
+
+.about-content {
+  padding: 20px 0;
+}
+
+.about-tag {
+  display: inline-block;
+  color: #a47748;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 18px;
+}
+
+.about-content h1 {
+  color: #422c1e;
+  font-family: Georgia, serif;
+  font-size: clamp(36px, 4vw, 52px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin-bottom: 22px;
+}
+
+.about-content p {
+  color: #806b59;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 16px;
+}
+
+/* STATISTICS */
+
+.about-info {
+  display: flex;
+  gap: 55px;
+  margin: 30px 0;
+  padding-top: 22px;
+  border-top: 1px solid #e7d5bd;
+}
+
+.info-box h2 {
+  font-family: Georgia, serif;
+  font-size: 35px;
+  color: #805333;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.info-box span {
+  font-size: 13px;
+  color: #806b59;
+  letter-spacing: 1px;
+}
+
+/* BUTTON */
+
+.about-btn {
+  background: #765035;
+  color: #fff8eb;
+  padding: 13px 30px;
+  border: 1px solid #765035;
+  border-radius: 3px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.about-btn:hover {
+  background: transparent;
+  color: #765035;
+}
+
+/* WHY CHOOSE US */
+
+.why-section {
+  width: 100%;
+  padding: 75px 5%;
+  background: #f6ecdc;
+}
+
+.why-heading {
+  max-width: 650px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.why-heading span {
+  color: #a47748;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.why-heading h1 {
+  font-family: Georgia, serif;
+  color: #422c1e;
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 500;
+  margin: 15px 0;
+}
+
+.why-heading p {
+  color: #806b59;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* FEATURE CARDS */
+
+.why-container {
+  max-width: 1150px;
+  width: 100%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.why-card {
+  position: relative;
+  padding: 28px 18px;
+  min-height: 240px;
+  background: transparent;
+  border: 1px solid #dfcbb0;
+  border-radius: 16px;
+  text-align: center;
+  transition: 0.4s ease;
+}
+
+.why-card:hover {
+  background: #fffaf2;
+  border-color: #a47748;
+  transform: translateY(-6px);
+}
+
+.why-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #946b43;
+  background: #ead9c0;
+  border-radius: 50%;
+  transition: 0.4s ease;
+}
+
+.why-card:hover .why-icon {
+  background: #765035;
+  color: white;
+  transform: rotate(-8deg);
+}
+
+.why-icon svg {
+  width: 25px;
+  height: 25px;
+  stroke-width: 1.5;
+}
+
+.why-card h3 {
+  font-family: Georgia, serif;
+  font-size: 19px;
+  color: #422c1e;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.why-card p {
+  color: #806b59;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* TABLET VIEW */
+
+@media (max-width: 900px) {
+
+  .about-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .aboutiimage {
+    max-width: 550px;
+    margin: auto;
+  }
+
+  .about-content {
+    text-align: center;
+  }
+
+  .about-info {
+    justify-content: center;
+  }
+
+  .why-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 650px;
+  }
+
+  .why-card {
+    min-height: 220px;
+  }
+}
+
+/* MOBILE VIEW */
+
+@media (max-width: 600px) {
+
+  .about-section {
+    padding: 65px 6%;
+  }
+
+  .why-section {
+    padding: 55px 6%;
+  }
+
+  .coffee-gif-frame {
+    height: 350px;
+    border-radius: 130px 130px 12px 12px;
+  }
+
+  .about-content h1 {
+    font-size: 32px;
+  }
+
+  .about-content p {
+    font-size: 14px;
+  }
+
+  .about-info {
+    gap: 30px;
+    margin: 25px 0;
+  }
+
+  .info-box h2 {
+    font-size: 28px;
+  }
+
+  .why-heading {
+    margin-bottom: 30px;
+  }
+
+  .why-heading h1 {
+    font-size: 29px;
+  }
+
+  .why-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .why-card {
+    min-height: 190px;
+    padding: 20px 10px;
+    border-radius: 12px;
+  }
+
+  .why-icon {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 14px;
+  }
+
+  .why-icon svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .why-card h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  .why-card p {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+  .why-container {
+    grid-template-columns: 1fr;
+    max-width: 300px;
+  }
+
+  .why-card {
+    min-height: 175px;
+    padding: 20px 15px;
+  }
+
+  .about-content h1 {
+    font-size: 28px;
+  }
+
+  .about-info {
+    gap: 20px;
+  }
+}
