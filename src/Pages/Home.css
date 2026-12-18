@@ -9,6 +9,12 @@
   box-sizing: border-box;
 }
 
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
 .home-page {
   width: 100%;
   background: #fff8eb;
@@ -21,31 +27,54 @@
 }
 
 /* ==============================
-   HERO SECTION
+   HERO SECTION VIDEO
 ============================== */
 
 .home-hero {
   width: 100%;
   min-height: 600px;
+  position: relative;
   display: flex;
   align-items: center;
   padding: 80px 8%;
-  background:
-    linear-gradient(
-      90deg,
-      rgba(35, 20, 12, 0.85),
-      rgba(35, 20, 12, 0.35)
-    ),
-url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1500");
- background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+  overflow: hidden;
+  background: #23140c;
 }
+
+/* Background Video */
+
+.hero-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 0;
+}
+
+/* Video Overlay */
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(35, 20, 12, 0.85),
+    rgba(35, 20, 12, 0.35)
+  );
+  z-index: 1;
+}
+
+/* Hero Content */
 
 .hero-content {
   width: 100%;
   max-width: 650px;
   color: white;
+  position: relative;
+  z-index: 2;
   animation: heroReveal 1s ease both;
 }
 
@@ -313,10 +342,8 @@ url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1500");
 }
 
 .why-section .section-heading {
-  width: 100%;
   max-width: 900px;
   margin: 0 auto 45px;
-  text-align: center;
 }
 
 .why-section .section-heading em {
@@ -325,20 +352,18 @@ url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1500");
 
 .why-container {
   width: 100%;
-  max-width: 1200px;
+  max-width: 1450px;
   margin: 0 auto;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 25px;
-  justify-content: center;
-  justify-items: stretch;
+  gap: 28px;
   align-items: stretch;
 }
 
 .why-card {
   width: 100%;
   min-width: 0;
-  min-height: 290px;
+  min-height: 300px;
   padding: 30px 22px;
   background: white;
   border: 1px solid #e2d8c8;
@@ -415,6 +440,7 @@ url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1500");
       rgba(35, 20, 12, 0.35)
     ),
     url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1800");
+
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -576,25 +602,6 @@ url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1500");
 }
 
 /* ==============================
-   LAPTOP RESPONSIVE
-   3 CARDS CENTER
-============================== */
-
-@media (min-width: 1025px) {
-
-  .why-container {
-    max-width: 1200px;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  .why-card {
-    width: 100%;
-  }
-}
-
-/* ==============================
    TABLET RESPONSIVE
 ============================== */
 
@@ -644,11 +651,9 @@ url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1500");
   }
 
   .why-container {
-    width: 100%;
     max-width: 900px;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 15px;
-    margin: 0 auto;
   }
 
   .why-card {
@@ -685,12 +690,20 @@ url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1500");
 
 @media (max-width: 600px) {
 
-  /* HERO */
+  /* HERO VIDEO */
 
   .home-hero {
     min-height: 430px;
     padding: 50px 6%;
-    background-position: center;
+  }
+
+  .hero-video {
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .hero-overlay {
+    background: rgba(35, 20, 12, 0.60);
   }
 
   .hero-content {
@@ -766,7 +779,6 @@ url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1500");
   }
 
   .product-card img {
-    width: 100%;
     height: 175px;
   }
 
@@ -806,60 +818,44 @@ url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1500");
 
   /* WHY CHOOSE US */
 
-  .home-page .why-section {
+  .why-section {
     width: 100%;
     padding: 45px 15px;
   }
 
-  .home-page .why-section .section-heading {
+  .why-section .section-heading {
     width: 100%;
     margin: 0 auto 25px;
     text-align: center;
   }
 
-  .home-page .why-section .why-container {
-    width: 100% !important;
-    max-width: 330px !important;
-    margin: 0 auto !important;
-
-    display: grid !important;
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-auto-flow: row !important;
-
-    gap: 15px !important;
-    justify-content: center;
-    justify-items: center;
+  .why-container {
+    width: 100%;
+    max-width: 330px;
+    margin: 0 auto;
+    grid-template-columns: 1fr;
+    gap: 15px;
   }
 
-  .home-page .why-section .why-card {
-    width: 100% !important;
-    max-width: 330px !important;
-    min-width: 0 !important;
-    min-height: 175px !important;
-
-    display: flex !important;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-
-    text-align: center;
-    padding: 20px 15px !important;
-    margin: 0 auto !important;
+  .why-card {
+    width: 100%;
+    min-height: 175px;
+    padding: 20px 15px;
   }
 
-  .home-page .why-section .why-icon {
+  .why-icon {
     width: 52px;
     height: 52px;
     font-size: 25px;
     margin-bottom: 12px;
   }
 
-  .home-page .why-section .why-card h3 {
+  .why-card h3 {
     font-size: 17px;
     margin-bottom: 8px;
   }
 
-  .home-page .why-section .why-card p {
+  .why-card p {
     font-size: 13px;
     line-height: 1.6;
     max-width: 270px;
@@ -1008,12 +1004,12 @@ url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1500");
     font-size: 17px;
   }
 
-  .home-page .why-section .why-container {
-    max-width: 290px !important;
+  .why-container {
+    max-width: 290px;
   }
 
-  .home-page .why-section .why-card {
-    min-height: 165px !important;
+  .why-card {
+    min-height: 165px;
   }
 
   .why-card h3 {
@@ -1033,40 +1029,26 @@ url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1500");
   }
 }
 
-@media screen and (min-width: 1025px) {
-  .home-page .why-section {
-    width: 100%;
+/* ==============================
+   LAPTOP / LARGE SCREEN
+============================== */
+
+@media (min-width: 1025px) {
+
+  .why-section {
     padding: 75px 5%;
-    margin: 0 auto;
   }
 
-  .home-page .why-section .section-heading {
-    width: 100%;
-    max-width: 100%;
-    text-align: center;
-    margin: 0 auto 45px;
-  }
-
-  .home-page .why-section .why-container {
-    width: 100%;
+  .why-container {
     max-width: 1450px;
-    margin: 0 auto;
-    display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 28px;
-    justify-content: center;
-    align-items: stretch;
   }
 
-  .home-page .why-section .why-card {
-    width: 100%;
-    max-width: none;
-    min-width: 0;
+  .why-card {
     min-height: 300px;
-    margin: 0;
   }
 }
-
 
 /* ==============================
    REDUCED MOTION

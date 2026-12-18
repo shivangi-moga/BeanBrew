@@ -6,7 +6,6 @@ import "./Home.css";
 function Home() {
 
   // POPULAR PRODUCTS
-
   const products = [
     {
       name: "Cappuccino",
@@ -26,31 +25,47 @@ function Home() {
   ];
 
   // WHY CHOOSE US
-
   const whyChoose = [
     {
       icon: "☕",
       title: "Fresh Coffee",
-      description: "Freshly brewed coffee with amazing taste and rich aroma."
+      description:
+        "Freshly brewed coffee with amazing taste and rich aroma."
     },
     {
       icon: "🌱",
       title: "Quality Beans",
-      description: "Carefully selected premium coffee beans for every cup."
+      description:
+        "Carefully selected premium coffee beans for every cup."
     },
     {
       icon: "❤️",
       title: "Made With Love",
-      description: "Every cup is prepared with care, passion and perfection."
-    },
+      description:
+        "Every cup is prepared with care, passion and perfection."
+    }
   ];
 
   return (
     <div className="home-page">
 
-      {/* HERO SECTION */}
+      {/* HERO SECTION WITH VIDEO */}
 
       <section className="home-hero">
+
+        <video
+          className="hero-video"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+        >
+  <source src="/coffee.mp4" type="video/mp4" />
+          Your browser does not support video.
+        </video>
+
+        <div className="hero-overlay"></div>
 
         <div className="hero-content">
 
@@ -272,7 +287,7 @@ function Home() {
 
       </section>
 
-      {/* FINAL BANNER */}
+      {/* FINAL VISIT BANNER */}
 
       <section className="visit-section">
 
